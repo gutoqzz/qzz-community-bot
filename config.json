@@ -1,0 +1,143 @@
+
+{
+    "canal_pedidos": 1541783356700631071,
+    "canal_vendas": 1587937872424476723,
+
+    "intervalo_simuladas_minutos": 60,
+    "intervalo_divulgacao_minutos": 120,
+
+    "ativar_mencoes": true,
+    "ativar_divulgacao": true,
+
+    "canais_divulgacao": [
+        1556911847515496458,
+        1573133614672126002,
+        1583474044920135720,
+        1583474309547163869,
+        1583474520554082324,
+        1586186353492623440,
+        1510260940527108117,
+        1542104721685221436,
+        1559529137734025226,
+        1559992044204597399,
+        1543919406931910676,
+        1583474824754364599
+    ],
+
+    "mensagens_divulgacao": [
+        "**ENTREGA 100% AUTOMATICA, PAGOU? = RECEBEU** <:emoji_5:1541835344641785906> <:emoji_7:1541837597767245905>\n\n||@everyone @here||"
+    ],
+
+    "produtos": [
+        {
+            "nome": "AUXÍLIO ANDROID - PERMANENTE",
+            "codigo": "f639f75c2a090x7",
+            "preco": 22.99
+        },
+        {
+            "nome": "AUXÍLIO ANDROID - 30 DIAS",
+            "codigo": "e5c5bce88mtz74o",
+            "preco": 15.99
+        },
+        {
+            "nome": "AUXÍLIO IPHONE - PERMANENTE",
+            "codigo": "34220081drnjrc2",
+            "preco": 22.99
+        },
+        {
+            "nome": "AUXÍLIO IPHONE - 15 DIAS",
+            "codigo": "3b7733b21fdxrk8",
+            "preco": 15.99
+        },
+        {
+            "nome": "PACK DE SENSI - ANDROID E IOS",
+            "codigo": "c252eb3941qefjp",
+            "preco": 14.99
+        },
+        {
+            "nome": "SENSI IOS - IPHONE",
+            "codigo": "ca1b652bfjimaod",
+            "preco": 9.99
+        },
+        {
+            "nome": "SENSI ANDROID",
+            "codigo": "f367aa04ce0l5b5",
+            "preco": 9.99
+        },
+        {
+            "nome": "GERADOR DE SENSI",
+            "codigo": "fc62a5344ir94o8",
+            "preco": 8.99
+        },
+        {
+            "nome": "BONECO LENTO ANDROID",
+            "codigo": "0a80f7b505mv4f4",
+            "preco": 9.99
+        },
+        {
+            "nome": "BONECO LENTO IOS",
+            "codigo": "1b9d4d6c59uepuj",
+            "preco": 9.99
+        },
+        {
+            "nome": "CONTAS GUEST",
+            "codigo": "173df05a2wvhpod",
+            "preco": 3.90
+        },
+        {
+            "nome": "PAINEL EXTERNAL ANDROID - 30 DIAS",
+            "codigo": "94c85a18bmj2wjk",
+            "preco": 24.90
+        },
+        {
+            "nome": "PAINEL EXTERNAL ANDROID - PERMANENTE",
+            "codigo": "97846f95ful8z14",
+            "preco": 34.90
+        },
+        {
+            "nome": "EXTERNAL IPHONE - 30 DIAS",
+            "codigo": "7ebedc3dbpqnnpv",
+            "preco": 24.99
+        },
+        {
+            "nome": "EXTERNAL IPHONE - PERMANENTE",
+            "codigo": "81868494emrdiw5",
+            "preco": 37.90
+        },
+        {
+            "nome": "RESOLUÇÃO ANDROID",
+            "codigo": "478d95dad4o80rm",
+            "preco": 10.99
+        },
+        {
+            "nome": "REMOTE ANDROID - 30 DIAS",
+            "codigo": "596dfa989e215hi",
+            "preco": 23.99
+        },
+        {
+            "nome": "REMOTE ANDROID - PERMANENTE",
+            "codigo": "caaa81a13b5ogf0",
+            "preco": 42.99
+        },
+        {
+            "nome": "REMOTE IPHONE - 30 DIAS",
+            "codigo": "71b074aa4drt101",
+            "preco": 23.99
+        },
+        {
+            "nome": "REMOTE IPHONE - PERMANENTE",
+            "codigo": "c7b2f1ac55kyyoh",
+            "preco": 42.99
+        },
+        {
+            "nome": "PAINEL INTERNAL EMULADOR - 30 DIAS",
+            "codigo": "e0ace15e2izd2hy",
+            "preco": 24.99
+        },
+        {
+            "nome": "PAINEL INTERNAL EMULADOR - PERMANENTE",
+            "codigo": "e310f33195wpzp8",
+            "preco": 37.99
+        }
+    ]
+}
