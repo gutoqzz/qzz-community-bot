@@ -3,8 +3,8 @@
     "canal_pedidos": 1541783356700631071,
     "canal_vendas": 1587937872424476723,
 
-    "intervalo_simuladas_minutos": 60,
-    "intervalo_divulgacao_minutos": 120,
+    "intervalo_simuladas_minutos": 240,
+    "intervalo_divulgacao_minutos": 180,
 
     "ativar_mencoes": true,
     "ativar_divulgacao": true,
